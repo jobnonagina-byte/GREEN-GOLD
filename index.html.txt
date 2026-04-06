@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Gold Traders LTD</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f1f14;
+    color: #fff;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(0,0,0,0.6);
+    position: sticky;
+    top: 0;
+}
+
+nav h1 {
+    color: gold;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8));
+}
+
+.hero img {
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: #4CAF50;
+}
+
+.hero p {
+    margin-top: 10px;
+    color: #ccc;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: gold;
+    margin-bottom: 20px;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #1c2f22;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+.contact input, .contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    background: gold;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    padding: 20px;
+    text-align: center;
+    color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>Green Gold</h1>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <img src="logo.png" alt="logo">
+    <h2>Green Gold Traders LTD</h2>
+    <p>Premium Coconut & Agricultural Trading Company</p>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Green Gold Traders LTD is a trusted supplier of high-quality coconut and agricultural products.
+        We connect farmers to markets and deliver excellence in every trade.
+    </p>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+    <h2>Our Products</h2>
+    <div class="cards">
+        <div class="card">Copra</div>
+        <div class="card">Coconuts</div>
+        <div class="card">Coconut Oil</div>
+        <div class="card">Agricultural Produce</div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+        <div class="card">Export & Trading</div>
+        <div class="card">Farmer Supply Chain</div>
+        <div class="card">Bulk Distribution</div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+    <h2>Gallery</h2>
+    <div class="cards">
+        <div class="card">🌴 Coconut Farms</div>
+        <div class="card">🚢 Export Shipping</div>
+        <div class="card">🥥 Products</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Your Message"></textarea>
+    <button onclick="sendMsg()">Send Message</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Green Gold Traders LTD. All rights reserved.</p>
+</footer>
+
+<script>
+function sendMsg(){
+    alert("Message sent! (This is a demo form)");
+}
+</script>
+
+</body>
+</html>
